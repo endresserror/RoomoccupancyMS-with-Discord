@@ -1,0 +1,15 @@
+[Unit]
+Description=Room occupancy Discord bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/pi/RoomoccupancyMS-with-Discord
+Environment=ROOMBOT_CONFIG=/home/pi/RoomoccupancyMS-with-Discord/config.json
+ExecStart=/home/pi/RoomoccupancyMS-with-Discord/.venv/bin/python /home/pi/RoomoccupancyMS-with-Discord/bot.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

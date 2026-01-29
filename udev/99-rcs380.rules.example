@@ -1,0 +1,4 @@
+# Example udev rule for Sony RC-S380 (vendor: 054c, product: 06c3)
+# Check actual IDs with: lsusb
+#
+# SUBSYSTEM=="usb", ATTR{idVendor}=="054c", ATTR{idProduct}=="06c3", MODE:="0666", GROUP:="plugdev"

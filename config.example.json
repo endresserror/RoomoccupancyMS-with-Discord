@@ -1,0 +1,10 @@
+{
+  "discord_token": "PUT_YOUR_BOT_TOKEN_HERE",
+  "enable_posts": false,
+  "channel_id": 0,
+  "presence_timeout_seconds": 600,
+  "users": {
+    "0123456789ABCDEF": "山田 太郎",
+    "FEDCBA9876543210": "佐藤 花子"
+  }
+}

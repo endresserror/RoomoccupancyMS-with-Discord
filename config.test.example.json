@@ -1,0 +1,6 @@
+{
+  "discord_token": "PUT_YOUR_BOT_TOKEN_HERE",
+  "flag_file": "occupied.flag",
+  "message_when_occupied": "(unused)",
+  "poll_seconds": 2.0
+}
